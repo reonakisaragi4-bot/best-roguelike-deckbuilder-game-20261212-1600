@@ -1,0 +1,44 @@
+/* Giltspire — page chrome around the canvas. The game itself draws on
+   the canvas; this only centres it and keeps it readable at any size. */
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #17120e;
+  color: #f2e3c6;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+#game {
+  width: min(1280px, 100%);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  display: block;
+  background: #221a13;
+  border: 2px solid #4a3823;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px #000000aa;
+  cursor: pointer;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+#help {
+  margin: 0;
+  font-size: 14px;
+  color: #b39a78;
+  text-align: center;
+}
